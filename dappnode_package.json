@@ -1,19 +1,24 @@
 {
   "name": "bind.dnp.dappnode.eth",
-  "version": "0.2.11",
+  "version": "0.2.17",
   "upstream": [
     {
       "repo": "DNSCrypt/dnscrypt-proxy",
-      "version": "2.1.20",
+      "version": "2.1.22",
       "arg": "UPSTREAM_VERSION"
     }
   ],
   "shortDescription": "DNS/ENS forwarder for Dappnode",
   "description": "Dappnode Core Package responsible for forwarding the DNS and ENS requests to the proper resolver",
-  "architectures": ["linux/amd64", "linux/arm64"],
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
   "type": "dncore",
   "author": "DAppNode Association <admin@dappnode.io> (https://github.com/dappnode)",
-  "categories": ["Developer tools"],
+  "categories": [
+    "Developer tools"
+  ],
   "links": {
     "homepage": "https://dappnode.com"
   },
@@ -27,8 +32,13 @@
   "license": "GPL-3.0",
   "globalEnvs": [
     {
-      "envs": ["DOMAIN", "INTERNAL_IP"],
-      "services": ["bind.dnp.dappnode.eth"]
+      "envs": [
+        "DOMAIN",
+        "INTERNAL_IP"
+      ],
+      "services": [
+        "bind.dnp.dappnode.eth"
+      ]
     }
   ]
 }
